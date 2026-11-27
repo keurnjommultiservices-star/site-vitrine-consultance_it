@@ -132,6 +132,13 @@
       "desc": "Calcule le montant à payer et les kWh obtenus selon la tranche tarifaire (DPP, DMP, PPP, PMP), avec achat maximum et historique des achats.",
       "loc": "Clients Woyofal, Sénégal",
       "status": "fait"
+    },
+    {
+      "status": "en_cours",
+      "title": "ATS Voyages, site vitrine de l'agence",
+      "tag": "Site Vitrine",
+      "desc": "Site de l'agence Adventures Travel & Services : billetterie et services aériens, demande de devis par e-mail et WhatsApp, espace d'administration pour mettre à jour le contenu.",
+      "loc": "Voyageurs et entreprises, Dakar"
     }
   ]
 }

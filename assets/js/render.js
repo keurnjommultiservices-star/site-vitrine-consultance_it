@@ -19,7 +19,8 @@ const CATEGORY_STYLE = {
   "Hôtellerie": { bg: "bg-hotel", icon: "🏨" },
   "E-commerce": { bg: "bg-ecommerce", icon: "🛒" },
   "Logistique": { bg: "bg-logistique", icon: "🚚" },
-  "Gestion": { bg: "bg-gestion", icon: "🏬" }
+  "Gestion": { bg: "bg-gestion", icon: "🏬" },
+  "Voyage": { bg: "bg-voyage", icon: "✈️" }
 };
 const DEFAULT_CATEGORY_STYLE = { bg: "bg-saas", icon: "💡" };
 
@@ -160,7 +161,8 @@ function renderRealisations(data) {
   grid.innerHTML = data.items.map(r => {
     const isFait = r.status === 'fait';
     const statusBadge = `<span class="status-badge ${isFait ? 'fait' : 'en-cours'}">${isFait ? 'Fait' : 'En cours'}</span>`;
-    const style = CATEGORY_STYLE[r.tag] || DEFAULT_CATEGORY_STYLE;
+    const tagKey = Object.keys(CATEGORY_STYLE).find(k => k.toLowerCase() === String(r.tag).trim().toLowerCase());
+    const style = CATEGORY_STYLE[tagKey] || DEFAULT_CATEGORY_STYLE;
     return `
     <div class="portfolio-card">
       <div class="card-image-placeholder ${style.bg}">

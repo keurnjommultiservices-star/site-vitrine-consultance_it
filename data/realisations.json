@@ -89,7 +89,7 @@
       "title": "StationCtrl — gestion de stations d'essence",
       "desc": "Plateforme en ligne pour les sociétés qui possèdent plusieurs stations : suivi du stock et des ventes par station, modes d'encaissement (espèces, Wave, Orange Money, carte, bons carburant) et centralisation des données au siège.",
       "loc": "Sociétés multi-stations, Sénégal",
-      "status": "en_cours"
+      "status": "fait"
     },
     {
       "tag": "Gestion",

@@ -4,11 +4,12 @@
       "icon": "web",
       "title": "Sites web",
       "sub": "Vitrines & institutionnels",
-      "desc": "**Sites vitrines pour cliniques, hôtels et administrations, pensés pour convertir un visiteur en appel ou en réservation WhatsApp — pas juste jolis, utiles**.",
+      "desc": "**Sites vitrines pour cliniques, hôtels, agences de voyages et administrations, pensés pour convertir un visiteur en appel, en demande de devis ou en réservation WhatsApp — pas juste jolis, utiles**.",
       "tags": [
         "Site institutionnel de commune",
         "Vitrine cabinet médical",
-        "Site hôtel avec réservation"
+        "Site hôtel avec réservation",
+        "Site d'agence de voyages avec devis"
       ]
     },
     {

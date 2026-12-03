@@ -106,7 +106,20 @@ collections:
               - label: "Icône"
                 name: "icon"
                 widget: "select"
-                options: ["web", "app", "shield", "chat"]
+                options:
+                  - { label: "Site web", value: "web" }
+                  - { label: "Application", value: "app" }
+                  - { label: "Bouclier (conseil)", value: "shield" }
+                  - { label: "Bulle WhatsApp", value: "chat" }
+                  - { label: "Avion (voyage)", value: "plane" }
+                  - { label: "Croix (pharmacie, santé)", value: "pharmacy" }
+                  - { label: "Toque (école)", value: "school" }
+                  - { label: "Graphique", value: "chart" }
+                  - { label: "Engrenage", value: "gear" }
+                  - { label: "Panier (commerce)", value: "cart" }
+                  - { label: "Bâtiment (administration)", value: "building" }
+                  - { label: "Téléphone (mobile)", value: "phone" }
+                  - { label: "Billet (paie)", value: "wallet" }
               - { label: "Titre", name: "title", widget: "string" }
               - { label: "Sous-titre", name: "sub", widget: "string" }
               - { label: "Description", name: "desc", widget: "text" }

@@ -139,6 +139,20 @@
       "tag": "Voyage",
       "desc": "Site de l'agence Adventures Travel & Services : billetterie et services aériens, demande de devis par e-mail et WhatsApp, espace d'administration pour mettre à jour le contenu.",
       "loc": "Voyageurs et entreprises, Dakar"
+    },
+    {
+      "status": "fait",
+      "tag": "Gestion",
+      "title": "Gestion Boucherie Yaye Ndeye Mané",
+      "desc": "Prise de commandes en ligne avec livraison par zone et confirmation sur WhatsApp, et tableau de bord de suivi des ventes pour une boucherie de viande de bœuf vendue au kilo.",
+      "loc": "Boucherie Yaye Ndeye Mané, Dakar"
+    },
+    {
+      "status": "fait",
+      "tag": "E-commerce",
+      "title": "Kane Parfumerie, site de vente de parfums",
+      "desc": "Catalogue de parfums avec espace d'administration pour gérer les produits, les prix et les photos, et commande ou paiement par WhatsApp, Wave ou Orange.",
+      "loc": "Kane Parfumerie, Zone de Captage"
     }
   ]
 }
